@@ -47,4 +47,7 @@ User-agent: ImagesiftBot
 User-agent: Meta-ExternalAgent
 User-agent: omgili
 User-agent: TimpiBot
+ChatGPT-User
+Claude-User
+Perplexity-User
 Disallow: /
