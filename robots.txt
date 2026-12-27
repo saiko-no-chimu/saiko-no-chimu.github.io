@@ -46,12 +46,12 @@ User-agent: ImagesiftBot
 User-agent: Meta-ExternalAgent
 User-agent: omgili
 User-agent: TimpiBot
-ChatGPT-User
-Claude-User
-Perplexity-User
-meta-externalfetcher
-MistralAI-User
-Amzn-User
-Google-Agent
-Google-GeminiNotebook
+User-agent: ChatGPT-User
+User-agent: Claude-User
+User-agent: Perplexity-User
+User-agent: meta-externalfetcher
+User-agent: MistralAI-User
+User-agent: Amzn-User
+User-agent: Google-Agent
+User-agent: Google-GeminiNotebook
 Disallow: /
